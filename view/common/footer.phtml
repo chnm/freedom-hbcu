@@ -25,9 +25,6 @@ foreach ( $socialNetworks as $social_network ) {
 			<div class="sponsor-logo">
 				<img src="<?php echo $this->assetUrl('img/neh.png'); ?>" alt="National Endowment for the Humanities">
 			</div>
-      <div class="sponsor-logo">
-				<img src="<?php echo $this->assetUrl('img/neh_perfect_union.png'); ?>" alt="National Endowment for the Humanities">
-			</div>
 			<div class="sponsor-logo">
 				<img src="<?php echo $this->assetUrl('img/imls.png'); ?>" alt="Institute of Museum and Library Services">
 			</div>
@@ -58,8 +55,8 @@ foreach ( $socialNetworks as $social_network ) {
 					<button class="footer-accordion-toggle" aria-expanded="false">About<span class="footer-toggle-icon">+</span></button>
 					<ul class="footer-nav-list">
 						<li><a href="https://hbcudigitalarchive.org/about/history-of-hbcus/">History of HBCUs</a></li>
-						<li><a href="https://hbcudigitalarchive.org/about/news-media/">News & Media</a></li>
 						<li><a href="https://hbcudigitalarchive.org/about/faqs/">FAQs</a></li>
+						<li><a href="https://hbcudigitalarchive.org/about/news-media/">News & Media</a></li>
 					</ul>
 				</div>
 
@@ -78,6 +75,7 @@ foreach ( $socialNetworks as $social_network ) {
 						<li><a href="https://hbcudigitalarchive.org/theory/">Theory</a></li>
 						<li><a href="https://hbcudigitalarchive.org/practice/">Practice</a></li>
 						<li><a href="https://hbcudigitalarchive.org/impact/">Impact</a></li>
+						<li><a href="https://hbcudigitalarchive.org/resources/">Resources</a></li>
 					</ul>
 				</div>
 
@@ -107,7 +105,7 @@ foreach ( $socialNetworks as $social_network ) {
 		<div class="footer-newsletter">
 			<h3 class="newsletter-heading">STAY UP TO DATE WITH THE HCAC!</h3>
 			<form class="newsletter-form" action="https://hbcudigitalarchive.org/" method="get">
-				<label for="newsletter-email" class="sr-only">Email address</label>
+				<label for="newsletter-email" class="screen-reader-text">Email address</label>
 				<input type="email" id="newsletter-email" name="email" placeholder="Enter your email here" required>
 				<button type="submit">SUBSCRIBE</button>
 			</form>
@@ -117,26 +115,23 @@ foreach ( $socialNetworks as $social_network ) {
 	<!-- Section 3: Red Bar (Copyright & Links) -->
 	<div class="footer-red-bar e-con-inner">
 		<div class="red-bar-content">
-			<div class="red-bar-left">
-				<div class="social-links">
-					<a href="https://www.facebook.com/NMAAHC" aria-label="Facebook" target="_blank">
-						<img src="<?php echo $this->assetUrl('img/facebook.svg'); ?>" alt="Facebook">
-					</a>
-					<a href="https://www.instagram.com/nmaahc/" aria-label="Instagram" target="_blank">
-						<img src="<?php echo $this->assetUrl('img/instagram.svg'); ?>" alt="Instagram">
-					</a>
-					<a href="https://www.youtube.com/@hcac_nmaahc" aria-label="YouTube" target="_blank">
-						<img src="<?php echo $this->assetUrl('img/youtube.svg'); ?>" alt="YouTube">
-					</a>
-				</div>
-
-				<div class="footer-links">
-					<a href="https://artsandculture.google.com/partner/national-museum-of-african-american-history-and-culture" target="_blank" rel="noopener">Google Arts & Culture</a>
-					<span class="separator">|</span>
-					<a href="https://www.si.edu/termsofuse" target="_blank" rel="noopener">Terms of Use</a>
-					<span class="separator">|</span>
-					<a href="https://www.si.edu/privacy" target="_blank" rel="noopener">Privacy</a>
-				</div>
+			<div class="social-links">
+				<a href="https://www.youtube.com/@hcac_nmaahc" aria-label="YouTube" target="_blank">
+					<img src="<?php echo $this->assetUrl('img/youtube.svg'); ?>" alt="YouTube">
+				</a>
+				<a href="https://www.facebook.com/NMAAHC" aria-label="Facebook" target="_blank">
+					<img src="<?php echo $this->assetUrl('img/facebook.svg'); ?>" alt="Facebook">
+				</a>
+				<a href="https://www.instagram.com/nmaahc/" aria-label="Instagram" target="_blank">
+					<img src="<?php echo $this->assetUrl('img/instagram.svg'); ?>" alt="Instagram">
+				</a>
+			</div>
+			<div class="footer-links">
+				<a href="https://artsandculture.google.com/partner/national-museum-of-african-american-history-and-culture" target="_blank" rel="noopener">Google Arts & Culture</a>
+				<span class="separator">|</span>
+				<a href="https://www.si.edu/termsofuse" target="_blank" rel="noopener">Terms of Use</a>
+				<span class="separator">|</span>
+				<a href="https://www.si.edu/privacy" target="_blank" rel="noopener">Privacy</a>
 			</div>
 
 			<div class="copyright">
