@@ -4941,12 +4941,13 @@ body.mobile-nav-open .golden-navigation {
   line-height: 1.6;
   color: #F6F4F3;
   text-decoration: none;
-  transition: color 0.2s ease;
   font-family: "Open Sans", sans-serif;
 }
 
-.footer-nav-section a:hover {
-  color: #EDAA16;
+.footer-nav-section a:hover,
+.footer-nav-section a:focus {
+  color: #F6F4F3;
+  text-decoration: underline;
 }
 
 /* Newsletter Signup (inside main footer) */
