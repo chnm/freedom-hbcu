@@ -707,12 +707,13 @@ body.mobile-nav-open {
   line-height: 1.6;
   color: $color__off-white;
   text-decoration: none;
-  transition: color 0.2s ease;
   font-family: 'Open Sans', sans-serif;
 }
 
-.footer-nav-section a:hover {
-  color: $color__gold;
+.footer-nav-section a:hover,
+.footer-nav-section a:focus {
+  color: $color__off-white;
+  text-decoration: underline;
 }
 
 /* Newsletter Signup (inside main footer) */
